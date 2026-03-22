@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+*.png
+*.webp
+*.zip
+*.md
+!README.md
+!DEPLOY.md
+brain/
